@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "superpowers": {
+      "command": "node",
+      "args": ["./mcp/superpowers-mcp/dist/index.js"],
+      "env": {}
+    }
+  }
+}
