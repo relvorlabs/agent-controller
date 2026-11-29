@@ -1,0 +1,16 @@
+# Installed dependencies
+node_modules/
+.mcp/superpowers-mcp/node_modules/
+
+# MCP server runtime (clone separately)
+mcp/superpowers-mcp/
+
+# Local skill archives
+achieve/
+
+# OS/editor
+.DS_Store
+*.log
+
+# Git internals
+.git/
